@@ -301,10 +301,11 @@ $('#dir').href=MAPS;
 
 /*
 $('#cal').href='https://calendar.google.com/calendar/render?action=TEMPLATE&text=Darshil+%26+Krupanshi+Wedding&dates=20270126T140000Z/20270126T170000Z&location='+encodeURIComponent('Ashirwad Party Plot, Kothariya, Rajkot');
+*/
+
 $$('.copy').forEach(b=>b.onclick=()=>{const text=b.dataset.a.split(',').map(k=>T[k][L]).join(', ');
  const no=()=>{const r=document.createRange();r.selectNodeContents(b.parentNode.querySelector(`[data-t=${b.dataset.a.split(',').pop()}]`));getSelection().removeAllRanges();getSelection().addRange(r)};
  navigator.clipboard?navigator.clipboard.writeText(text).then(()=>b.textContent=T.copied[L],no):no()});
-*/
 
 /* decorations */
 const img=src=>new Promise(r=>{const i=new Image;i.onload=()=>r(i);i.onerror=()=>r(null);i.src=src});
