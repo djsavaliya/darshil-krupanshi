@@ -237,7 +237,7 @@ gan:uri('<circle cx="50" cy="50" r="47" fill="#5a1726" stroke="#d9b56a" stroke-w
 const gd=v=>L?String(v).replace(/\d/g,d=>'૦૧૨૩૪૫૬૭૮૯'[d]):v;
 function render(){
  $$('[data-t]').forEach(e=>e.innerHTML=gd(T[e.dataset.t][L]));
- $('#lang').textContent=L?'View in English':'ગુજરાતીમાં જુઓ';
+ $('#lang').textContent=L?'Switch to English':'ગુજરાતીમાં જુઓ';
  $('#wa').href='https://wa.me/919825773500?text='+encodeURIComponent(L?'હા, દર્શિલ અને કૃપાંશીના શુભ લગ્નમાં અમે જરૂર પધારીશું.':'Yes, we will be happy to join Darshil and Krupanshi’s wedding celebrations.');document.documentElement.lang=L?'gu':'en';
  if(opened)names(false);
  if(MUSIC.mode==='youtube')$('#snd').textContent=T.song[L];
